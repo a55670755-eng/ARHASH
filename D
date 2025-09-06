@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arhashgroup OÜ – Arhitektuur ja disain</title>
+<style>
+  body { font-family: 'Arial', sans-serif; margin:0; padding:0; line-height:1.6; color:#333; scroll-behavior: smooth; }
+  header { background:#2c3e50; color:#fff; padding:80px 20px; text-align:center; position: relative; }
+  header h1 { margin:0; font-size:3em; animation: fadeIn 1.5s ease; }
+  header p { font-size:1.2em; margin-top:10px; animation: fadeIn 2s ease; }
+  @keyframes fadeIn { from {opacity:0; transform: translateY(20px);} to {opacity:1; transform: translateY(0);} }
+  
+  nav { position:fixed; top:0; width:100%; background:rgba(44, 62, 80, 0.95); padding:10px 0; z-index:1000; text-align:center; }
+  nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; transition:0.3s; }
+  nav a:hover { color:#f39c12; }
+
+  section { padding:60px 20px; max-width:1000px; margin:0 auto; }
+  h2 { text-align:center; margin-bottom:40px; color:#2c3e50; position: relative; }
+  h2::after { content:''; width:60px; height:3px; background:#f39c12; display:block; margin:10px auto 0; border-radius:2px; }
+
+  .portfolio { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+  .portfolio img { width:300px; height:200px; object-fit:cover; border-radius:8px; transition: transform 0.3s; }
+  .portfolio img:hover { transform: scale(1.05); }
+
+  .services { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+  .service { flex:1 1 250px; border:1px solid #ccc; padding:25px; border-radius:8px; text-align:center; background:#f9f9f9; transition: transform 0.3s, box-shadow 0.3s; }
+  .service:hover { transform: translateY(-5px); box-shadow:0 10px 20px rgba(0,0,0,0.1); }
+
+  form { max-width:500px; margin:0 auto; display:flex; flex-direction:column; gap:15px; }
+  input, textarea { padding:12px; font-size:1em; border:1px solid #ccc; border-radius:6px; transition:0.3s; }
+  input:focus, textarea:focus { border-color:#f39c12; outline:none; }
+  button { padding:12px; font-size:1.1em; border:none; border-radius:6px; background:#f39c12; color:#fff; cursor:pointer; transition:0.3s; }
+  button:hover { background:#e67e22; }
+
+  .cta-button { display:block; width:200px; margin:30px auto 0; padding:15px; font-size:1.2em; background:#f39c12; color:#fff; text-align:center; border-radius:8px; text-decoration:none; transition:0.3s; }
+  .cta-button:hover { background:#e67e22; }
+
+  footer { text-align:center; padding:20px; background:#f4f4f4; margin-top:40px; }
+
+  @media(max-width:768px){ .services, .portfolio { flex-direction:column; align-items:center; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#portfolio">Projektid</a>
+  <a href="#services">Teenused</a>
+  <a href="#contact">Kontakt</a>
+</nav>
+
+<header>
+  <h1>Arhashgroup OÜ</h1>
+  <p>Arhitektuur ja disain ilma piirideta – korterite ümberkorraldusest kuni korterelamute restaureerimiseni</p>
+  <a href="#contact" class="cta-button">Tellige projekt</a>
+</header>
+
+<section id="portfolio">
+  <h2>Meie projektid</h2>
+  <div class="portfolio">
+    <img src="https://via.placeholder.com/300x200" alt="Projekt 1">
+    <img src="https://via.placeholder.com/300x200" alt="Projekt 2">
+    <img src="https://via.placeholder.com/300x200" alt="Projekt 3">
+    <img src="https://via.placeholder.com/300x200" alt="Projekt 4">
+  </div>
+</section>
+
+<section id="services">
+  <h2>Meie teenused</h2>
+  <div class="services">
+    <div class="service">
+      <h3>Korterite ja majade ümberkorraldusprojektid</h3>
+      <p>Kõik vajalikud dokumendid ja kooskõlastused planeeringumuudatuste jaoks.</p>
+    </div>
+    <div class="service">
+      <h3>Ehitusluba</h3>
+      <p>Projektide ettevalmistamine ametliku loa saamiseks.</p>
+    </div>
+    <div class="service">
+      <h3>Kasutusluba (objekti valmimine)</h3>
+      <p>Objekti jälgimine pärast ehitust või rekonstrueerimist.</p>
+    </div>
+    <div class="service">
+      <h3>Arhitektuuriprojekteerimine</h3>
+      <p>Individuaalsed lahendused eramajadele, kontoritele ja äriruumidele.</p>
+    </div>
+    <div class="service">
+      <h3>Korterelamute restaureerimine</h3>
+      <p>Ajaloolise väärtuse säilitamine ja moderniseerimine.</p>
+    </div>
+    <div class="service">
+      <h3>Interjööri disain ja inseneriteenused</h3>
+      <p>Terviklikud lahendused planeerimiseks, stiiliks, inseneritehnika ja tehniliste süsteemide jaoks.</p>
+    </div>
+    <div class="service">
+      <h3>Territooriumide haldus ja haljastus</h3>
+      <p>Maastikukujundus, rohealad ja avalike ning eraalade organiseerimine.</p>
+    </div>
+    <div class="service">
+      <h3>Konsultatsioonid ja projektide juhtimine</h3>
+      <p>Materjalivalikust kuni ehitus- ja disainilahenduste koordineerimiseni.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Kontakt</h2>
+  <form action="mailto:info@arhash.ee" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Teie nimi" required>
+    <input type="email" name="email" placeholder="Teie email" required>
+    <textarea name="message" rows="5" placeholder="Teie sõnum" required></textarea>
+    <button type="submit">Saada</button>
+  </form>
+  <p style="text-align:center; margin-top:15px;">Telefon: +372 534 08 498 | Email: info@arhash.ee</p>
+</section>
+
+<footer>
+  <p>© 2025 Arhashgroup OÜ. Kõik õigused kaitstud.</p>
+</footer>
+
+</body>
+</html>
